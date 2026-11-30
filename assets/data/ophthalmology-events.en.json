@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "language": "en",
-  "verifiedAt": "2026-11-09",
-  "generatedAt": "2026-11-09T22:50:04+03:00",
+  "verifiedAt": "2026-11-30",
+  "generatedAt": "2026-11-30T12:33:00+03:00",
   "events": [
     {
       "id": "fedorov-2026",
@@ -3108,8 +3108,8 @@
       "program": "https://2027.apaophth.org/program-overview/",
       "registration": "https://2027.apaophth.org/registration/",
       "submit": "https://congress.2027.apaophth.org/",
-      "verified": "2026-11-09",
-      "description": "The 42nd APAO Congress in Singapore, expected to host more than 7,000 ophthalmologists and over 800 international speakers across 19 subspecialties, with dedicated AI, wet-lab and practical-course content.",
+      "verified": "2026-11-30",
+      "description": "The 42nd APAO Congress in Singapore, expected to host more than 7,000 ophthalmologists and over 800 international speakers across 19 subspecialties, with dedicated AI, wet-lab and practical-course content. No virtual attendance option. Advance registration rates end Feb 25, 2027; certificates available after attendance and survey.",
       "deadlines": [
         {
           "kind": "abstract",
@@ -3135,7 +3135,7 @@
         1.35,
         103.82
       ],
-      "dateSource": "https://2027.apaophth.org/"
+      "dateSource": "https://2027.apaophth.org/apao-2027-faqs/"
     },
     {
       "id": "nanos-2027",
@@ -3992,8 +3992,8 @@
       "program": "https://www.arvo.org/annual-meeting/program-schedule",
       "registration": "https://www.arvo.org/annual-meeting/registration",
       "submit": "https://www.arvo.org/annual-meeting/abstracts",
-      "verified": "2026-11-09",
-      "description": "ARVO 2027 in San Diego offers in-person papers/posters and an On-Demand upload-only option for authors unable to attend. Generative AI use in abstracts must be disclosed under the organiser’s policy.",
+      "verified": "2026-11-30",
+      "description": "ARVO 2027 in San Diego offers in-person papers/posters and an On-Demand upload-only option for authors unable to attend. Generative AI use in abstracts must be disclosed under the organiser’s policy. 2027 ARVO membership is required to submit an abstract (online membership payment by Dec 4, 5pm EST). Acceptance decisions: Jan 14, 2027; presentation scheduling: Feb 11. Withdraw full abstract by Feb 5 to avoid its appearance as WITHDRAWN. Membership dues do not include meeting registration.",
       "deadlines": [
         {
           "kind": "grant",
@@ -4039,13 +4039,50 @@
           "zone": "America/New_York",
           "url": "https://www.arvo.org/annual-meeting/registration",
           "note": ""
+        },
+        {
+          "kind": "registration",
+          "label": "ARVO 2027 membership required for abstract submission (online)",
+          "date": "2026-12-04T17:00:00-05:00",
+          "timeKnown": true,
+          "zone": "America/New_York",
+          "url": "https://www.arvo.org/annual-meeting/abstracts",
+          "note": "Paper membership applications: Dec 1"
+        },
+        {
+          "kind": "notification",
+          "label": "Abstract acceptance/rejection notification",
+          "date": "2027-01-14",
+          "timeKnown": false,
+          "zone": "",
+          "url": "https://www.arvo.org/annual-meeting/abstracts/policies-and-procedures",
+          "note": ""
+        },
+        {
+          "kind": "notification",
+          "label": "Full abstract withdrawal deadline",
+          "date": "2027-02-05",
+          "timeKnown": false,
+          "zone": "",
+          "url": "https://www.arvo.org/annual-meeting/abstracts/policies-and-procedures",
+          "note": ""
+        },
+        {
+          "kind": "notification",
+          "label": "Presentation format and scheduling notification",
+          "date": "2027-02-11",
+          "timeKnown": false,
+          "zone": "",
+          "url": "https://www.arvo.org/annual-meeting/abstracts/policies-and-procedures",
+          "note": ""
         }
       ],
       "coordinates": [
         32.72,
         -117.16
       ],
-      "dateSource": "https://www.arvo.org/annual-meeting/"
+      "dateSource": "https://www.arvo.org/annual-meeting/abstracts/policies-and-procedures",
+      "submissionNote": " Membership: Dec 4, 5 pm EST; acceptance: Jan 14; scheduling: Feb 11; withdrawal: Feb 5."
     },
     {
       "id": "wcpos-vi-2027",
@@ -4712,8 +4749,8 @@
       "program": "https://soe2027.soevision.org/scientific-programme-2/",
       "registration": "https://soe2027.soevision.org/registration/",
       "submit": "https://soe2027.soevision.org/abstract-submission/",
-      "verified": "2026-11-09",
-      "description": "European Society of Ophthalmology Congress 2027 with International Society of Ocular Trauma. Dates and location are listed by the organiser; further details are available at the official source.",
+      "verified": "2026-11-30",
+      "description": "European Society of Ophthalmology Congress 2027 with International Society of Ocular Trauma. Dates and location are listed by the organiser; further details are available at the official source. Joint congress with ISOT ocular-trauma programme: oral, video and ePoster abstracts due Jan 19, 2027 at 23:59 GMT. Accepted presenting authors register by March 24. SOE €300 travel grants for eligible young ophthalmologists aged ≤40 within 5 years of independent practice presenting accepted oral abstracts; opt in while submitting, no separate application, congress registration not included. Early bird ends March 24. An inconsistent acceptance-year statement on the SOE general abstract page is not added as a deadline.",
       "deadlines": [
         {
           "kind": "abstract",
@@ -4731,15 +4768,15 @@
           "timeKnown": true,
           "zone": "GMT",
           "url": "https://soe2027.soevision.org/isot-abstract-submission/",
-          "note": ""
+          "note": "Oral, video and ePoster submissions; decisions March 9, 2027"
         },
         {
           "kind": "registration",
-          "label": "Presenting author registration",
+          "label": "Early bird and presenting-author registration for abstract publication",
           "date": "2027-03-24",
           "timeKnown": false,
           "zone": "",
-          "url": "https://soe2027.soevision.org/abstract-submission/",
+          "url": "https://soe2027.soevision.org/registration/",
           "note": ""
         }
       ],
@@ -4747,7 +4784,7 @@
         37.98,
         23.73
       ],
-      "dateSource": "https://soe2027.soevision.org/"
+      "dateSource": "https://soe2027.soevision.org/isot-abstract-submission/"
     },
     {
       "id": "cos-2027",
@@ -5100,8 +5137,8 @@
     {
       "id": "cataract-refractive-cornea-2027",
       "featured": false,
-      "title": "Modern Technologies in Cataract, Refractive and Corneal Surgery 2027",
-      "fullTitle": "Fyodorov Readings 2027: 27th All-Russian Scientific and Practical Congress with International Participation “Modern Technologies in Cataract, Refractive and Corneal Surgery”",
+      "title": "Cataract 2027 — Centenary of S. N. Fyodorov",
+      "fullTitle": "27th Russian Congress on Modern Cataract, Refractive and Corneal Surgery — S. N. Fyodorov Centenary",
       "org": "Russian Society of Ophthalmologists / MNTK",
       "start": "2027-10-07",
       "end": "2027-10-09",
@@ -5121,8 +5158,8 @@
       "program": "https://oor.ru/events",
       "registration": "https://oor.ru/events",
       "submit": null,
-      "verified": "2026-11-09",
-      "description": "Dates published in the official RSO calendar; registration and submission details pending.",
+      "verified": "2026-11-30",
+      "description": "Dates published in the official RSO calendar; registration and submission details pending. The congress commemorates S. N. Fyodorov's centenary and features challenging cases and live surgery.",
       "deadlines": [],
       "coordinates": [
         55.76,
@@ -5750,6 +5787,76 @@
         41.88,
         -87.63
       ]
+    },
+    {
+      "id": "apao-2029",
+      "featured": false,
+      "title": "44th APAO Congress 2029",
+      "fullTitle": "Asia-Pacific Academy of Ophthalmology Congress 2029",
+      "org": "Asia-Pacific Academy of Ophthalmology",
+      "start": "2029-03-28",
+      "end": "2029-04-01",
+      "city": "Kyoto",
+      "country": "Japan",
+      "region": "Asia-Pacific",
+      "mode": "In person",
+      "venue": "Kyoto; venue to be announced",
+      "categories": [
+        "Research",
+        "Cataract / IOL",
+        "Retina",
+        "Glaucoma",
+        "Cornea"
+      ],
+      "description": "APAO officially lists Kyoto and March 28–April 1, 2029. Venue, registration, fees, abstract deadlines and CME are not yet announced.",
+      "coordinates": [
+        35.0116,
+        135.7681
+      ],
+      "credits": "Not yet announced",
+      "submissionOpen": false,
+      "official": "https://apaophth.org/congress/calendar/",
+      "program": "https://apaophth.org/congress/calendar/",
+      "registration": null,
+      "submit": null,
+      "verified": "2026-11-30",
+      "deadlines": [],
+      "dateSource": "https://apaophth.org/congress/calendar/"
+    },
+    {
+      "id": "apao-2030",
+      "featured": false,
+      "title": "45th APAO Congress 2030",
+      "fullTitle": "Asia-Pacific Academy of Ophthalmology Congress 2030",
+      "org": "Asia-Pacific Academy of Ophthalmology",
+      "start": "2030-03-06",
+      "end": "2030-03-10",
+      "city": "Sydney",
+      "country": "Australia",
+      "region": "Asia-Pacific",
+      "mode": "In person",
+      "venue": "Sydney; venue to be announced",
+      "categories": [
+        "Research",
+        "Cataract / IOL",
+        "Retina",
+        "Glaucoma",
+        "Cornea"
+      ],
+      "description": "APAO officially lists Sydney and March 6–10, 2030. Venue, registration, fees, abstract deadlines and CME are not yet announced.",
+      "coordinates": [
+        -33.8688,
+        151.2093
+      ],
+      "credits": "Not yet announced",
+      "submissionOpen": false,
+      "official": "https://apaophth.org/congress/calendar/",
+      "program": "https://apaophth.org/congress/calendar/",
+      "registration": null,
+      "submit": null,
+      "verified": "2026-11-30",
+      "deadlines": [],
+      "dateSource": "https://apaophth.org/congress/calendar/"
     }
   ]
 }
