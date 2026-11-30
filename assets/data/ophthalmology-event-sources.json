@@ -2337,6 +2337,75 @@
       "watchTerms": [
         "October 14-17, 2028"
       ]
+    },
+    {
+      "id": "apao-2029-official-2026-11-30",
+      "official": true,
+      "url": "https://apaophth.org/congress/calendar/",
+      "eventIds": [
+        "apao-2029"
+      ],
+      "watchTerms": [
+        "APAO 2029",
+        "Kyoto"
+      ]
+    },
+    {
+      "id": "apao-2030-official-2026-11-30",
+      "official": true,
+      "url": "https://apaophth.org/congress/calendar/",
+      "eventIds": [
+        "apao-2030"
+      ],
+      "watchTerms": [
+        "APAO 2030",
+        "Sydney"
+      ]
+    },
+    {
+      "id": "artificial-vision-2026-official-2026-11-30",
+      "official": true,
+      "url": "https://arvoconnect.arvo.org/events/event-description?CalendarEventKey=571771ee-eb3c-4921-8268-019d4f8b19d4&Home=%2Fhome",
+      "eventIds": [
+        "artificial-vision-2026"
+      ],
+      "watchTerms": []
+    },
+    {
+      "id": "arvo-advance-2027-official-2026-11-30",
+      "official": true,
+      "url": "https://arvoconnect.arvo.org/events/event-description?CalendarEventKey=03a38ec4-ee9a-499d-a129-01a11bf19aa5&Home=%2Fevents%2Fcalendar",
+      "eventIds": [
+        "arvo-advance-2027"
+      ],
+      "watchTerms": []
+    },
+    {
+      "id": "columbia-bcsc-2027-official-2026-11-30",
+      "official": true,
+      "url": "https://arvoconnect.arvo.org/events/event-description?CalendarEventKey=95b83575-9b04-4447-8f27-019fadc2e1fc&Home=%2Fevents%2Fcalendar",
+      "eventIds": [
+        "columbia-bcsc-2027"
+      ],
+      "watchTerms": []
+    },
+    {
+      "id": "escrs-2028-official-2026-11-30",
+      "official": true,
+      "url": "https://www.escrs.org/escrs-annual-events/46th-congress-of-the-escrs",
+      "eventIds": [
+        "escrs-2028"
+      ],
+      "watchTerms": []
+    },
+    {
+      "id": "tear-research-network-2027-official-2026-11-30",
+      "official": true,
+      "url": "https://arvoconnect.arvo.org/events/calendar",
+      "eventIds": [
+        "tear-research-network-2027"
+      ],
+      "watchTerms": []
     }
   ]
 }
