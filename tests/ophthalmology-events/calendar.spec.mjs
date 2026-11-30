@@ -17,6 +17,7 @@ for(const site of cases)for(const view of views)for(const theme of ['light','dar
     page.on('pageerror',error=>errors.push(String(error)));
     const response=await page.goto(site.path,{waitUntil:'domcontentloaded'});
     expect(response.status()).toBe(200);
+    await page.waitForFunction(() => !!document.querySelector('#events-grid .favorite-btn[data-favorite]'));
     await expect(page.locator('#stat-events')).toHaveText(/^\d+$/);
     await expect(page.locator('#events-grid .event-card').first()).toBeVisible();
     const count=Number(await page.locator('#stat-events').textContent());
@@ -53,7 +54,7 @@ for(const site of cases)for(const view of views)for(const theme of ['light','dar
     const size=await page.evaluate(()=>({scroll:document.documentElement.scrollWidth,width:document.documentElement.clientWidth}));
     expect(size.scroll).toBeLessThanOrEqual(size.width+2);
     expect(errors).toEqual([]);
-    await page.screenshot({path:'test-results/'+site.name+'-'+view.name+'-'+theme+'.png',fullPage:true});
+    await page.screenshot({path:'test-results/'+site.name+'-'+view.name+'-'+theme+'.png',fullPage:false});
     await context.close();
   });
 }
