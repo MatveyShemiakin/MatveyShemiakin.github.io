@@ -8,6 +8,11 @@ on:
 
 permissions:
   contents: read
+  actions: write
+
+concurrency:
+  group: otr-interview-prepare
+  cancel-in-progress: true
 
 jobs:
   prepare:
@@ -19,7 +24,13 @@ jobs:
         id: source
         with:
           path: /tmp/otr-interview-source
-          key: otr-interview-4951617721-720p-v1
+          key: otr-interview-4951617721-240p-timing-v1
+      - name: Stop superseded media downloads
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api -X POST repos/MatveyShemiakin/MatveyShemiakin.github.io/actions/runs/47550408269/cancel || true
+          gh api -X POST repos/MatveyShemiakin/MatveyShemiakin.github.io/actions/runs/47551175578/cancel || true
       - name: Install media tools
         run: |
           sudo apt-get update -qq
@@ -32,7 +43,7 @@ jobs:
           python -u - <<'PY'
           import concurrent.futures, pathlib, urllib.request, urllib.parse, time
           base = pathlib.Path("/tmp/otr-interview-source")
-          url = "https://bl.webcaster.pro/media/playlist/free_e2246c6a2e1220f59ff7934a9280b471/5_4747449941/720p/d968ad5ffadf322a32ae2717ec9efca4/4951617721.m3u8?sr=61"
+          url = "https://bl.webcaster.pro/media/playlist/free_e2246c6a2e1220f59ff7934a9280b471/5_4747449941/240p/d968ad5ffadf322a32ae2717ec9efca4/4951617721.m3u8?sr=61"
           headers = {"User-Agent": "Mozilla/5.0", "Referer": "https://otr-online.ru/"}
           def get(url):
               if urllib.parse.urlparse(url).hostname not in {"bl.webcaster.pro", "mcdn.webcaster.pro"}:
@@ -47,7 +58,16 @@ jobs:
           playlist = get(url).decode()
           assert "#EXT-X-ENDLIST" in playlist, "Expected finite broadcast"
           assert "#EXT-X-KEY:" not in playlist, "Unexpected encrypted source"
-          urls = [urllib.parse.urljoin(url, line.strip()) for line in playlist.splitlines() if line.strip() and not line.startswith("#")]
+          urls = []
+          elapsed = 0
+          duration = 0
+          for line in playlist.splitlines():
+              if line.startswith("#EXTINF:"):
+                  duration = float(line.split(":")[1].split(",")[0])
+              elif line.strip() and not line.startswith("#"):
+                  if elapsed < 2254:
+                      urls.append(urllib.parse.urljoin(url, line.strip()))
+                  elapsed += duration
           print("SOURCE_SEGMENTS", len(urls), flush=True)
           def fetch_segment(item):
               i, u = item
