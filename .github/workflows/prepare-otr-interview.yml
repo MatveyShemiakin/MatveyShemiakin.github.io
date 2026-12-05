@@ -47,7 +47,7 @@ jobs:
           
           timing = json.loads(pathlib.Path('/tmp/otr-timing/timing.json').read_text())
           words = [word for row in timing for word in row['words']]
-          normalize = lambda text: re.sub(r'[^�-�a-z0-9]', '', text.lower().replace('�', '�'))
+          normalize = lambda text: re.sub(r'[^а-яa-z0-9]', '', text.lower().replace('ё', 'е'))
           tokens = [normalize(word['w']) for word in words]
           
           
@@ -73,9 +73,9 @@ jobs:
           
           
           RANGES = [
-              speech_range('� ���� �� ��ࢮ�', '����ᮢ � ��᫥��⢨�', 400),
-              speech_range('���� ⠪�� �ਡ��', '᪢����� ������ ண�����', 800),
-              speech_range('� ⮦� ����', '����⥫쭮 �����⠥�', 1500),
+              speech_range('Я считаю что первое', 'вопросов и последствий', 400),
+              speech_range('Есть такой прибор', 'сквозной замены роговицы', 800),
+              speech_range('Я тоже считаю', 'значительно возрастает', 1500),
           ]
           PLAYLIST = 'https://bl.webcaster.pro/media/playlist/free_e2246c6a2e1220f59ff7934a9280b471/5_4747449941/720p/d968ad5ffadf322a32ae2717ec9efca4/4951617721.m3u8?sr=61'
           HEADERS = {'User-Agent': 'Mozilla/5.0', 'Referer': 'https://otr-online.ru/'}
