@@ -29,7 +29,7 @@ jobs:
         if: steps.source.outputs.cache-hit != 'true'
         run: |
           mkdir -p /tmp/otr-interview-source
-          ffmpeg -hide_banner -loglevel warning -nostdin -n -referer 'https://otr-online.ru/' -i 'https://bl.webcaster.pro/media/playlist/free_e2246c6a2e1220f59ff7934a9280b471/5_4747449941/720p/d968ad5ffadf322a32ae2717ec9efca4/4951617721.m3u8?sr=61' -map 0:v:0 -map 0:a:0 -c copy /tmp/otr-interview-source/episode.mp4
+          ffmpeg -hide_banner -loglevel warning -nostdin -n -allowed_extensions ALL -allowed_segment_extensions ALL -referer 'https://otr-online.ru/' -i 'https://bl.webcaster.pro/media/playlist/free_e2246c6a2e1220f59ff7934a9280b471/5_4747449941/720p/d968ad5ffadf322a32ae2717ec9efca4/4951617721.m3u8?sr=61' -map 0:v:0 -map 0:a:0 -c copy /tmp/otr-interview-source/episode.mp4
       - name: Inspect source and transcribe timing
         run: |
           ffprobe -v error -show_entries format=duration,size:stream=codec_name,width,height,r_frame_rate,sample_rate,channels -of json /tmp/otr-interview-source/episode.mp4
