@@ -1,10 +1,10 @@
 [
   {
     "id": "events",
-    "event_id": "events:21",
+    "event_id": "events:22",
     "published": "2026-08-16",
-    "updated": "2026-12-05",
-    "revision": 21,
+    "updated": "2026-12-21",
+    "revision": 22,
     "kind": "updated",
     "title": "Офтальмологические события",
     "title_en": "Ophthalmology events",
