@@ -2406,6 +2406,132 @@
         "tear-research-network-2027"
       ],
       "watchTerms": []
+    },
+    {
+      "id": "iirst-2027-official-2026-12-21-1",
+      "official": true,
+      "url": "https://iirstmeeting.com/en/congress-information/welcome-message",
+      "eventIds": [
+        "iirst-2027"
+      ],
+      "watchTerms": []
+    },
+    {
+      "id": "iirst-2027-official-2026-12-21-2",
+      "official": true,
+      "url": "https://iirstmeeting.com/zh-tw/registration",
+      "eventIds": [
+        "iirst-2027"
+      ],
+      "watchTerms": []
+    },
+    {
+      "id": "world-rop-2027-official-2026-12-21-1",
+      "official": true,
+      "url": "https://7thworldropcongress.com/",
+      "eventIds": [
+        "world-rop-2027"
+      ],
+      "watchTerms": []
+    },
+    {
+      "id": "world-rop-2027-official-2026-12-21-2",
+      "official": true,
+      "url": "https://7thworldropcongress.com/registration",
+      "eventIds": [
+        "world-rop-2027"
+      ],
+      "watchTerms": []
+    },
+    {
+      "id": "world-rop-2027-official-2026-12-21-3",
+      "official": true,
+      "url": "https://7thworldropcongress.com/abstract",
+      "eventIds": [
+        "world-rop-2027"
+      ],
+      "watchTerms": []
+    },
+    {
+      "id": "world-rop-2027-official-2026-12-21-4",
+      "official": true,
+      "url": "https://7thworldropcongress.com/congress/visa",
+      "eventIds": [
+        "world-rop-2027"
+      ],
+      "watchTerms": []
+    },
+    {
+      "id": "retina-brazil-2027-official-2026-12-21-1",
+      "official": true,
+      "url": "https://retina2027.com.br/sobre-o-evento/",
+      "eventIds": [
+        "retina-brazil-2027"
+      ],
+      "watchTerms": []
+    },
+    {
+      "id": "bh-retina-summit-2027-official-2026-12-21-1",
+      "official": true,
+      "url": "https://bhretinasummit.com.br/",
+      "eventIds": [
+        "bh-retina-summit-2027"
+      ],
+      "watchTerms": []
+    },
+    {
+      "id": "bh-retina-summit-2027-official-2026-12-21-2",
+      "official": true,
+      "url": "https://bhretinasummit.com.br/inscricoes.html",
+      "eventIds": [
+        "bh-retina-summit-2027"
+      ],
+      "watchTerms": []
+    },
+    {
+      "id": "ito-escrs-2027-official-2026-12-21-1",
+      "official": true,
+      "url": "https://t.me/aoru_uz/225",
+      "eventIds": [
+        "ito-escrs-2027"
+      ],
+      "watchTerms": []
+    },
+    {
+      "id": "ito-escrs-2027-official-2026-12-21-2",
+      "official": true,
+      "url": "https://aoru.uz",
+      "eventIds": [
+        "ito-escrs-2027"
+      ],
+      "watchTerms": []
+    },
+    {
+      "id": "eso-go-2027-official-2026-12-21-1",
+      "official": true,
+      "url": "https://eso-conferences.com/eso-go-2027/",
+      "eventIds": [
+        "eso-go-2027"
+      ],
+      "watchTerms": []
+    },
+    {
+      "id": "helmholtz-achievements-2027-official-2026-12-21-1",
+      "official": true,
+      "url": "https://igb.ru/news/news-list/natsionalnyy-kongress-dostizheniya-i-perspektivy-v-oftalmologii-2027/",
+      "eventIds": [
+        "helmholtz-achievements-2027"
+      ],
+      "watchTerms": []
+    },
+    {
+      "id": "kazan-new-technologies-2027-official-2026-12-21-1",
+      "official": true,
+      "url": "https://medialnn.ru/?id=81298",
+      "eventIds": [
+        "kazan-new-technologies-2027"
+      ],
+      "watchTerms": []
     }
   ]
 }

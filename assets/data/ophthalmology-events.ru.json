@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "language": "ru",
-  "verifiedAt": "2026-11-30",
-  "generatedAt": "2026-11-30T12:33:00+03:00",
+  "verifiedAt": "2026-12-21",
+  "generatedAt": "2026-12-21T17:10:00+03:00",
   "events": [
     {
       "id": "fedorov-2026",
@@ -2834,6 +2834,39 @@
       "dateSource": "https://ossacongress.co.za/"
     },
     {
+      "id": "helmholtz-achievements-2027",
+      "featured": false,
+      "level": "national",
+      "title": "Достижения и перспективы в офтальмологии 2027",
+      "fullTitle": "Достижения и перспективы в офтальмологии 2027",
+      "org": "НМИЦ глазных болезней им. Гельмгольца",
+      "start": "2027-03-10",
+      "end": "2027-03-12",
+      "city": "Онлайн",
+      "country": "Россия",
+      "region": "Россия",
+      "mode": "Онлайн",
+      "venue": "Цифровой формат",
+      "categories": [
+        "Исследования",
+        "Глаукома",
+        "Сетчатка",
+        "Воспаление",
+        "Катаракта / ИОЛ",
+        "Рефракция"
+      ],
+      "credits": "CME/НМО: уточняйте у организатора",
+      "submissionOpen": false,
+      "official": "https://igb.ru/news/news-list/natsionalnyy-kongress-dostizheniya-i-perspektivy-v-oftalmologii-2027/",
+      "program": null,
+      "registration": null,
+      "submit": null,
+      "verified": "2026-12-21",
+      "description": "Национальный конгресс с международным участием в цифровом формате. Глаукома, сетчатка, воспалительные заболевания, витреоретинальная и катарактальная хирургия, миопия и рефракция.",
+      "deadlines": [],
+      "dateSource": "https://igb.ru/news/news-list/natsionalnyy-kongress-dostizheniya-i-perspektivy-v-oftalmologii-2027/"
+    },
+    {
       "id": "asrs-business-retina-2027",
       "title": "ASRS Business of Retina 2027",
       "fullTitle": "ASRS Business of Retina 2027",
@@ -3278,6 +3311,39 @@
       "dateSource": "https://convention.jtbcom.co.jp/fujiretina/information/index.html"
     },
     {
+      "id": "iirst-2027",
+      "featured": false,
+      "level": "specialty",
+      "title": "Ежегодная встреча IIRST 2027",
+      "fullTitle": "Ежегодная встреча IIRST 2027",
+      "org": "Intraocular Implant & Refractive Society of Taiwan (IIRST)",
+      "start": "2027-03-27",
+      "end": "2027-03-28",
+      "city": "Тайбэй",
+      "country": "Тайвань",
+      "region": "Китай / Большой Китай",
+      "mode": "Очно",
+      "venue": "Chang Yung-Fa Foundation International Convention Center",
+      "categories": [
+        "Катаракта / ИОЛ",
+        "Рефракция"
+      ],
+      "credits": "CME/НМО: уточняйте у организатора",
+      "submissionOpen": false,
+      "official": "https://iirstmeeting.com/en/congress-information/welcome-message",
+      "program": null,
+      "registration": "https://iirstmeeting.com/zh-tw/registration",
+      "submit": null,
+      "verified": "2026-12-21",
+      "description": "Ежегодная встреча по катарактальной и рефракционной хирургии совместно с ESCRS. Официальная страница регистрации 2027 года — на китайском языке.",
+      "deadlines": [],
+      "coordinates": [
+        25.03,
+        121.57
+      ],
+      "dateSource": "https://iirstmeeting.com/en/congress-information/welcome-message"
+    },
+    {
       "id": "ascrs-2027",
       "featured": true,
       "title": "ASCRS 2027",
@@ -3520,6 +3586,42 @@
       "dateSource": "https://euretina.org/euretinai-2027/"
     },
     {
+      "id": "eso-go-2027",
+      "featured": false,
+      "level": "major",
+      "title": "ESO-GO 2027",
+      "fullTitle": "ESO-GO 2027",
+      "org": "Emirates Society of Ophthalmology / Gulf Ophthalmology Societies",
+      "start": "2027-04-09",
+      "end": "2027-04-11",
+      "city": "Абу-Даби",
+      "country": "ОАЭ",
+      "region": "Ближний Восток",
+      "mode": "Очно",
+      "venue": "ADNEC Centre Abu Dhabi",
+      "categories": [
+        "Исследования",
+        "Катаракта / ИОЛ",
+        "Сетчатка",
+        "Глаукома",
+        "Роговица"
+      ],
+      "credits": "CME/НМО: уточняйте у организатора",
+      "submissionOpen": false,
+      "official": "https://eso-conferences.com/eso-go-2027/",
+      "program": null,
+      "registration": null,
+      "submit": null,
+      "verified": "2026-12-21",
+      "description": "24-я конференция Emirates Society of Ophthalmology и 2-й конгресс офтальмологических обществ стран Персидского залива. Научные сессии и хирургические wet labs.",
+      "deadlines": [],
+      "coordinates": [
+        24.42,
+        54.44
+      ],
+      "dateSource": "https://eso-conferences.com/eso-go-2027/"
+    },
+    {
       "id": "ukiscrs-cornea-day-2027",
       "featured": false,
       "level": "specialty",
@@ -3587,6 +3689,39 @@
         -58.38
       ],
       "dateSource": "https://paao.org/events/argentina-2027/"
+    },
+    {
+      "id": "retina-brazil-2027",
+      "featured": false,
+      "level": "specialty",
+      "title": "Retina 2027 · SBRV",
+      "fullTitle": "Retina 2027 · SBRV",
+      "org": "Sociedade Brasileira de Retina e Vítreo (SBRV)",
+      "start": "2027-04-14",
+      "end": "2027-04-17",
+      "city": "Белу-Оризонти",
+      "country": "Бразилия",
+      "region": "Латинская Америка",
+      "mode": "Очно",
+      "venue": "Уточняется",
+      "categories": [
+        "Сетчатка",
+        "Исследования"
+      ],
+      "credits": "CME/НМО: уточняйте у организатора",
+      "submissionOpen": false,
+      "official": "https://retina2027.com.br/sobre-o-evento/",
+      "program": null,
+      "registration": null,
+      "submit": null,
+      "verified": "2026-12-21",
+      "description": "Конгресс Бразильского общества сетчатки и стекловидного тела: визуализация, клинические исследования, генетика и новые методы лечения.",
+      "deadlines": [],
+      "coordinates": [
+        -19.92,
+        -43.94
+      ],
+      "dateSource": "https://retina2027.com.br/sobre-o-evento/"
     },
     {
       "id": "apspos-capos-2027",
@@ -3878,6 +4013,57 @@
       "dateSource": "https://www.sfo-online.fr/"
     },
     {
+      "id": "kazan-new-technologies-2027",
+      "featured": false,
+      "level": "regional",
+      "title": "Новые технологии в офтальмологии · Казань 2027",
+      "fullTitle": "Новые технологии в офтальмологии · Казань 2027",
+      "org": "Медиаль / офтальмологическое сообщество Казани",
+      "start": "2027-04-23",
+      "end": "2027-04-23",
+      "city": "Казань",
+      "country": "Россия",
+      "region": "Россия",
+      "mode": "Гибрид",
+      "venue": "ИТ-парк им. Башира Рамеева, ул. Спартаковская, 2, корп. 1",
+      "categories": [
+        "Исследования"
+      ],
+      "credits": "НМО: документы поданы",
+      "submissionOpen": true,
+      "official": "https://medialnn.ru/?id=81298",
+      "program": null,
+      "registration": "https://medialnn.ru/?id=81298",
+      "submit": "https://medialnn.ru/?id=81298",
+      "verified": "2026-12-21",
+      "description": "Республиканская научно-практическая конференция к юбилеям офтальмологической службы Татарстана. Доступно дистанционное участие. Документы для НМО поданы, баллы ещё не подтверждены.",
+      "deadlines": [
+        {
+          "kind": "abstract",
+          "label": "Окончание заявок на участие с докладом",
+          "date": "2027-02-08",
+          "timeKnown": false,
+          "zone": "Europe/Moscow",
+          "url": "https://medialnn.ru/?id=81298",
+          "note": ""
+        },
+        {
+          "kind": "registration",
+          "label": "Окончание заявок слушателей",
+          "date": "2027-04-21",
+          "timeKnown": false,
+          "zone": "Europe/Moscow",
+          "url": "https://medialnn.ru/?id=81298",
+          "note": ""
+        }
+      ],
+      "coordinates": [
+        55.78,
+        49.12
+      ],
+      "dateSource": "https://medialnn.ru/?id=81298"
+    },
+    {
       "id": "oculoplastica-mexico-2027",
       "featured": false,
       "level": "specialty",
@@ -4122,6 +4308,41 @@
       ],
       "dateSource": "https://wspos.org/wcpos-vi/",
       "submissionNote": "По информации организатора, приём тезисов открыт. Подтверждённый срок подачи в доступных правилах конгресса не указан."
+    },
+    {
+      "id": "ito-escrs-2027",
+      "featured": false,
+      "level": "major",
+      "title": "ITO & ESCRS Academy 2027",
+      "fullTitle": "ITO & ESCRS Academy 2027",
+      "org": "Association of Ophthalmologists of the Republic of Uzbekistan (AORU) / ESCRS",
+      "start": "2027-05-13",
+      "end": "2027-05-15",
+      "city": "Ташкент",
+      "country": "Узбекистан",
+      "region": "СНГ",
+      "mode": "Очно",
+      "venue": "Дворец симпозиумов",
+      "categories": [
+        "Катаракта / ИОЛ",
+        "Рефракция",
+        "Глаукома",
+        "Исследования"
+      ],
+      "credits": "CME/НМО: уточняйте у организатора",
+      "submissionOpen": false,
+      "official": "https://t.me/aoru_uz/225",
+      "program": "https://aoru.uz",
+      "registration": "https://aoru.uz",
+      "submit": null,
+      "verified": "2026-12-21",
+      "description": "III международный конгресс «Инновационные технологии в офтальмологии». Регистрация открыта; ESCRS Academy, секция по глаукоме с EGS и хирургические wet labs.",
+      "deadlines": [],
+      "coordinates": [
+        41.31,
+        69.28
+      ],
+      "dateSource": "https://t.me/aoru_uz/225"
     },
     {
       "id": "eucornea-2027",
@@ -4933,6 +5154,67 @@
       "dateSource": "https://www.asrs.org/annual-meeting"
     },
     {
+      "id": "bh-retina-summit-2027",
+      "featured": false,
+      "level": "specialty",
+      "title": "10-й BH Retina Summit",
+      "fullTitle": "10-й BH Retina Summit",
+      "org": "BH Retina Summit",
+      "start": "2027-08-12",
+      "end": "2027-08-14",
+      "city": "Белу-Оризонти",
+      "country": "Бразилия",
+      "region": "Латинская Америка",
+      "mode": "Очно",
+      "venue": "The One Business",
+      "categories": [
+        "Сетчатка",
+        "Исследования"
+      ],
+      "credits": "CME/НМО: уточняйте у организатора",
+      "submissionOpen": false,
+      "official": "https://bhretinasummit.com.br/",
+      "program": null,
+      "registration": "https://bhretinasummit.com.br/inscricoes.html",
+      "submit": null,
+      "verified": "2026-12-21",
+      "description": "Клиническая и хирургическая ретинология. Тарифы (BRL, врачи / fellows и ординаторы): первые 100 участников 1 350/830; до 28 апреля 1 520/930; 29 апреля–2 августа 1 670/1 020; на месте при наличии мест 1 800/1 120. Запрос отмены до 12 июля; удерживается 30%.",
+      "deadlines": [
+        {
+          "kind": "registration",
+          "label": "Льготный тариф регистрации",
+          "date": "2027-04-28",
+          "timeKnown": false,
+          "zone": "America/Sao_Paulo",
+          "url": "https://bhretinasummit.com.br/inscricoes.html",
+          "note": ""
+        },
+        {
+          "kind": "registration",
+          "label": "Запрос отмены регистрации",
+          "date": "2027-07-12",
+          "timeKnown": false,
+          "zone": "America/Sao_Paulo",
+          "url": "https://bhretinasummit.com.br/inscricoes.html",
+          "note": ""
+        },
+        {
+          "kind": "registration",
+          "label": "Окончание предварительного тарифа",
+          "date": "2027-08-02",
+          "timeKnown": false,
+          "zone": "America/Sao_Paulo",
+          "url": "https://bhretinasummit.com.br/inscricoes.html",
+          "note": ""
+        }
+      ],
+      "coordinates": [
+        -19.92,
+        -43.94
+      ],
+      "dateSource": "https://bhretinasummit.com.br/"
+    },
+    {
       "id": "world-keratoconus-2027",
       "featured": false,
       "title": "IV Всемирный конгресс по кератоконусу",
@@ -5138,6 +5420,77 @@
       ],
       "dateSource": "https://dog.org/veranstaltungen/dog-kongress/dog-2027-vom-30-september-bis-zum-3-oktober-2027",
       "submissionOpens": "2027-02-01"
+    },
+    {
+      "id": "world-rop-2027",
+      "featured": false,
+      "level": "major",
+      "title": "7-й Всемирный конгресс по ретинопатии недоношенных · TMS",
+      "fullTitle": "7-й Всемирный конгресс по ретинопатии недоношенных · TMS",
+      "org": "Taiwan Macula Society (TMS)",
+      "start": "2027-10-01",
+      "end": "2027-10-03",
+      "city": "Таоюань",
+      "country": "Тайвань",
+      "region": "Китай / Большой Китай",
+      "mode": "Очно",
+      "venue": "Chang Gung International Convention Center",
+      "categories": [
+        "Сетчатка",
+        "Детская офтальмология",
+        "Исследования"
+      ],
+      "credits": "CME/НМО: уточняйте у организатора",
+      "submissionOpen": true,
+      "official": "https://7thworldropcongress.com/",
+      "program": null,
+      "registration": "https://7thworldropcongress.com/registration",
+      "submit": "https://7thworldropcongress.com/abstract",
+      "verified": "2026-12-21",
+      "description": "Совместно с ежегодной встречей TMS 2027. Принимаются устные доклады, постеры и электронные постеры. Тарифы USD (ранний / стандартный): офтальмологи 250/300; члены TMS 150/200; ординаторы 50/100; группы от 5 человек 150/200 за участника. Докладчики регистрируются, оплачивают взнос и участвуют очно.",
+      "deadlines": [
+        {
+          "kind": "abstract",
+          "label": "Подача тезисов",
+          "date": "2027-04-25",
+          "timeKnown": false,
+          "zone": "Asia/Taipei",
+          "url": "https://7thworldropcongress.com/abstract",
+          "note": "Устные доклады, постеры, электронные постеры"
+        },
+        {
+          "kind": "registration",
+          "label": "Ранняя регистрация",
+          "date": "2027-07-30",
+          "timeKnown": false,
+          "zone": "Asia/Taipei",
+          "url": "https://7thworldropcongress.com/registration",
+          "note": ""
+        },
+        {
+          "kind": "registration",
+          "label": "Запрос визовой поддержки",
+          "date": "2027-07-30",
+          "timeKnown": false,
+          "zone": "Asia/Taipei",
+          "url": "https://7thworldropcongress.com/congress/visa",
+          "note": ""
+        },
+        {
+          "kind": "registration",
+          "label": "Окончание регистрации",
+          "date": "2027-09-17",
+          "timeKnown": false,
+          "zone": "Asia/Taipei",
+          "url": "https://7thworldropcongress.com/registration",
+          "note": ""
+        }
+      ],
+      "coordinates": [
+        25.06,
+        121.37
+      ],
+      "dateSource": "https://7thworldropcongress.com/"
     },
     {
       "id": "cataract-refractive-cornea-2027",
