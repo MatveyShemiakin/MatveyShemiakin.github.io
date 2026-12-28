@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "language": "en",
   "verifiedAt": "2026-12-28",
-  "generatedAt": "2026-12-28T17:55:38+03:00",
+  "generatedAt": "2026-12-28T18:00:06+03:00",
   "events": [
     {
       "id": "fedorov-2026",
@@ -4269,6 +4269,58 @@
       ],
       "dateSource": "https://www.arvo.org/annual-meeting/abstracts/policies-and-procedures",
       "submissionNote": " Membership: Dec 4, 5 pm EST; acceptance: Jan 14; scheduling: Feb 11; withdrawal: Feb 5."
+    },
+    {
+      "id": "sunset-capital-2027",
+      "featured": false,
+      "level": "national",
+      "title": "Sunset Capital 2027",
+      "fullTitle": "4th Volga Ophthalmology Forum with international participation “Sunset Capital”",
+      "org": "Medial / Nizhny Novgorod Regional Ophthalmological Society",
+      "start": "2027-05-06",
+      "end": "2027-05-07",
+      "city": "Nizhny Novgorod",
+      "country": "Russia",
+      "region": "Russia",
+      "mode": "Hybrid",
+      "venue": "OKA Congress Centre, 27 Gagarin Avenue",
+      "categories": [
+        "Research",
+        "Paediatric ophthalmology"
+      ],
+      "credits": "NMO application submitted; credits not confirmed",
+      "submissionOpen": true,
+      "official": "https://medialnn.ru/?id=78815",
+      "program": null,
+      "registration": "https://medialnn.ru/?id=78815",
+      "submit": "https://medialnn.ru/?id=78815",
+      "verified": "2026-12-28",
+      "description": "Forum on adult and paediatric ophthalmology, diagnosis, treatment and rehabilitation, with a Nizhny Novgorod–Tashkent video link.",
+      "coordinates": [
+        56.3269,
+        44.0059
+      ],
+      "dateSource": "https://medialnn.ru/?id=78815",
+      "deadlines": [
+        {
+          "kind": "abstract",
+          "label": "Deadline for applications to present",
+          "date": "2027-03-01",
+          "timeKnown": false,
+          "zone": "Europe/Moscow",
+          "url": "https://medialnn.ru/?id=78815",
+          "note": ""
+        },
+        {
+          "kind": "registration",
+          "label": "Deadline for attendee applications",
+          "date": "2027-05-04",
+          "timeKnown": false,
+          "zone": "Europe/Moscow",
+          "url": "https://medialnn.ru/?id=78815",
+          "note": ""
+        }
+      ]
     },
     {
       "id": "wcpos-vi-2027",

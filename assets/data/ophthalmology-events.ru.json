@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "language": "ru",
   "verifiedAt": "2026-12-28",
-  "generatedAt": "2026-12-28T17:55:38+03:00",
+  "generatedAt": "2026-12-28T18:00:06+03:00",
   "events": [
     {
       "id": "fedorov-2026",
@@ -4273,6 +4273,58 @@
       ],
       "dateSource": "https://www.arvo.org/annual-meeting/abstracts/policies-and-procedures",
       "submissionNote": " Членство: до 4 декабря, 17:00 EST; письмо о принятии: 14 января; расписание: 11 февраля; отзыв тезисов: до 5 февраля."
+    },
+    {
+      "id": "sunset-capital-2027",
+      "featured": false,
+      "level": "national",
+      "title": "Столица закатов — 2027",
+      "fullTitle": "IV Приволжский офтальмологический форум с международным участием «Столица закатов»",
+      "org": "Медиаль / Нижегородское отделение Общества офтальмологов России",
+      "start": "2027-05-06",
+      "end": "2027-05-07",
+      "city": "Нижний Новгород",
+      "country": "Россия",
+      "region": "Россия",
+      "mode": "Гибрид",
+      "venue": "Конгресс-центр «ОКА», просп. Гагарина, 27",
+      "categories": [
+        "Исследования",
+        "Детская офтальмология"
+      ],
+      "credits": "Документы на НМО поданы; баллы не подтверждены",
+      "submissionOpen": true,
+      "official": "https://medialnn.ru/?id=78815",
+      "program": null,
+      "registration": "https://medialnn.ru/?id=78815",
+      "submit": "https://medialnn.ru/?id=78815",
+      "verified": "2026-12-28",
+      "description": "Форум по детской и взрослой офтальмологии, диагностике, лечению и реабилитации с телемостом Нижний Новгород — Ташкент.",
+      "coordinates": [
+        56.3269,
+        44.0059
+      ],
+      "dateSource": "https://medialnn.ru/?id=78815",
+      "deadlines": [
+        {
+          "kind": "abstract",
+          "label": "Окончание приёма заявок на выступление с докладом",
+          "date": "2027-03-01",
+          "timeKnown": false,
+          "zone": "Europe/Moscow",
+          "url": "https://medialnn.ru/?id=78815",
+          "note": ""
+        },
+        {
+          "kind": "registration",
+          "label": "Окончание приёма заявок слушателей",
+          "date": "2027-05-04",
+          "timeKnown": false,
+          "zone": "Europe/Moscow",
+          "url": "https://medialnn.ru/?id=78815",
+          "note": ""
+        }
+      ]
     },
     {
       "id": "wcpos-vi-2027",
