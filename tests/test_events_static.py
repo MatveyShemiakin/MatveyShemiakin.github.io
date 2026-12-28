@@ -43,6 +43,39 @@ class StaticEventsTests(unittest.TestCase):
                 self.assertNotIn('style=', text)
                 self.assertEqual(text.count('id="events-grid"'), 1)
 
+    def test_locale_catalogues_and_static_counters_match(self):
+        datasets = {
+            lang: json.loads((ROOT / f'assets/data/ophthalmology-events.{lang}.json').read_text())
+            for lang in ('ru', 'en')
+        }
+        def facts(dataset):
+            events = dataset['events']
+            self.assertEqual(len(events), len({e['id'] for e in events}))
+            result = {}
+            for e in events:
+                dates = [tuple(d.get(k) for k in ('kind', 'date', 'timeKnown', 'zone', 'url'))
+                         for d in e['deadlines']]
+                # The same kind/date can describe different actions, but exact rows must be unique.
+                rows = [tuple(d.get(k) for k in ('kind', 'date', 'url', 'label')) for d in e['deadlines']]
+                self.assertEqual(len(rows), len(set(rows)), e['id'])
+                result[e['id']] = (
+                    tuple(e.get(k) for k in ('start', 'end', 'submissionOpen', 'submissionOpens',
+                                             'official', 'dateSource', 'coordinates')),
+                    dates,
+                )
+            return result
+        self.assertEqual(facts(datasets['ru']), facts(datasets['en']))
+        counters = {}
+        for lang in ('ru', 'en'):
+            text = (ROOT / ('en/' if lang == 'en' else '') / 'for-doctors/events/index.html').read_text()
+            nodes = Elements(text).nodes
+            counters[lang] = {
+                n['attrs']['id']: text[n['open_end']:n['close_start']]
+                for n in nodes if n['attrs'].get('id') in ('stat-events', 'stat-open', 'stat-deadlines')
+            }
+            self.assertEqual(len(counters[lang]), 3)
+        self.assertEqual(counters['ru'], counters['en'])
+
     def test_renderer_uses_catalogue_and_is_idempotent(self):
         module = self.renderer()
         for lang in ('ru', 'en'):

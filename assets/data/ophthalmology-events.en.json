@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "language": "en",
-  "verifiedAt": "2026-12-21",
-  "generatedAt": "2026-12-21T17:10:00+03:00",
+  "verifiedAt": "2026-12-28",
+  "generatedAt": "2026-12-28T17:55:38+03:00",
   "events": [
     {
       "id": "fedorov-2026",
@@ -3509,7 +3509,7 @@
       "program": "https://www.wsopras2027.org/index.php?c=category&id=2",
       "registration": "https://www.wsopras2027.org/",
       "submit": "https://www.wsopras2027.org/index.php?c=category&id=3",
-      "verified": "2026-11-09",
+      "verified": "2026-12-28",
       "description": "WSOPRAS 2027 in Beijing: orbital, lacrimal, eyelid and aesthetic surgery, scientific presentations and live surgery.",
       "deadlines": [
         {
@@ -3608,7 +3608,7 @@
       "program": null,
       "registration": null,
       "submit": null,
-      "verified": "2026-12-21",
+      "verified": "2026-12-28",
       "description": "24th Emirates Society of Ophthalmology Conference and 2nd Gulf Ophthalmology Societies Congress. Scientific sessions and surgical wet labs.",
       "deadlines": [],
       "coordinates": [
@@ -4721,17 +4721,17 @@
       "country": "Russia",
       "region": "Russia",
       "mode": "In person",
-      "venue": "Moscow, Russia",
+      "venue": "S. Fyodorov National Medical Research Center for Eye Microsurgery, 59A Beskudnikovsky Boulevard, Moscow",
       "categories": [
         "Research"
       ],
       "credits": "CME/CPD: check with organiser",
       "submissionOpen": false,
-      "official": "https://oor.ru/events",
-      "program": "https://oor.ru/events",
-      "registration": "https://oor.ru/events",
+      "official": "https://fedorovskie.oor.ru/",
+      "program": "https://fedorovskie.oor.ru/",
+      "registration": "https://fedorovskie.oor.ru/",
       "submit": null,
-      "verified": "2026-11-09",
+      "verified": "2026-12-28",
       "description": "All-Russian Conference of Young Scientists “Fyodorov Readings 2027”. Dates and location are listed by the organiser; further details are available at the official source.",
       "deadlines": [],
       "level": "specialty",
@@ -4739,7 +4739,39 @@
         55.76,
         37.62
       ],
-      "dateSource": "https://oor.ru/events"
+      "dateSource": "https://fedorovskie.oor.ru/"
+    },
+    {
+      "id": "prikamskie-zori-2027",
+      "featured": false,
+      "credits": "CME/CPD: check with organiser",
+      "submissionOpen": false,
+      "program": null,
+      "registration": null,
+      "submit": null,
+      "verified": "2026-12-28",
+      "deadlines": [],
+      "level": "national",
+      "title": "Prikamskie Zori 2027",
+      "fullTitle": "26th Scientific and Practical Conference of Ophthalmologists of the Perm Region “Prikamskie Zori 2027”",
+      "org": "Perm State Medical University / Perm Region Ministry of Health / Russian Ophthalmological Society",
+      "start": "2027-06-04",
+      "end": "2027-06-04",
+      "city": "Perm",
+      "country": "Russia",
+      "region": "Russia",
+      "mode": "In person",
+      "venue": "AMAKS Premier Hotel, 43 Monastyrskaya Street",
+      "categories": [
+        "Research"
+      ],
+      "official": "https://xn--80afhhg1accse2o.xn--p1ai/conferences/konferentsiya-oftalmologov-prikamskie-zori-2027",
+      "dateSource": "https://xn--80afhhg1accse2o.xn--p1ai/conferences/konferentsiya-oftalmologov-prikamskie-zori-2027",
+      "coordinates": [
+        58.0105,
+        56.2502
+      ],
+      "description": "Regional ophthalmology conference. The date and venue are published by the conference’s permanent information partner Organ Zreniya; programme, registration and submission details are not yet confirmed."
     },
     {
       "id": "colatoc-guatemala-2027",
@@ -5034,7 +5066,7 @@
       "program": "https://www.cos-sco.ca/education-and-resources/annual-meetings-and-exhibitions/",
       "registration": "https://www.cos-sco.ca/education-and-resources/annual-meetings-and-exhibitions/",
       "submit": "https://cos-sco.secure-platform.com/2027",
-      "verified": "2026-11-09",
+      "verified": "2026-12-28",
       "description": "COS annual meeting in Ottawa includes scientific sessions, practical workshops and a surgical Film Festival. Abstract and video submissions are closed.",
       "deadlines": [
         {
@@ -5070,7 +5102,60 @@
         -75.7
       ],
       "dateSource": "https://www.cos-sco.ca/education-and-resources/annual-meetings-and-exhibitions/",
-      "submissionNote": "Abstract and film submissions are closed; attendance confirmation for accepted presenters is due 23 January 2027."
+      "submissionNote": "Abstract and film submissions are closed; accepted presenters must confirm attendance by 23 January 2027, 15:59 ET."
+    },
+    {
+      "id": "apcv-2027",
+      "featured": false,
+      "credits": "CME/CPD: check with organiser",
+      "submissionOpen": false,
+      "program": null,
+      "registration": null,
+      "submit": "https://apcv2027.github.io/",
+      "verified": "2026-12-28",
+      "deadlines": [
+        {
+          "kind": "abstract",
+          "label": "Abstract submission opens",
+          "date": "2027-01-01",
+          "timeKnown": false,
+          "zone": "Asia/Bangkok",
+          "url": "https://apcv2027.github.io/",
+          "note": ""
+        },
+        {
+          "kind": "abstract",
+          "label": "Abstract submission closes",
+          "date": "2027-02-28",
+          "timeKnown": false,
+          "zone": "Asia/Bangkok",
+          "url": "https://apcv2027.github.io/",
+          "note": ""
+        }
+      ],
+      "level": "specialty",
+      "title": "APCV 2027",
+      "fullTitle": "19th Asia-Pacific Conference on Vision (APCV 2027)",
+      "org": "Faculty of Medicine, Chulalongkorn University",
+      "start": "2027-06-30",
+      "end": "2027-07-02",
+      "city": "Bangkok",
+      "country": "Thailand",
+      "region": "Asia-Pacific",
+      "mode": "In person",
+      "venue": "Rattanawithayapat Building, King Chulalongkorn Memorial Hospital",
+      "categories": [
+        "Research",
+        "Neuro-ophthalmology"
+      ],
+      "official": "https://apcv2027.github.io/",
+      "dateSource": "https://apcv2027.github.io/",
+      "coordinates": [
+        13.7563,
+        100.5018
+      ],
+      "description": "Vision science conference covering visual perception, neuroscience, eye movements and clinical vision research. Acceptance notifications expected by the end of March; registration and grants are not yet announced.",
+      "submissionOpens": "2027-01-01"
     },
     {
       "id": "anzpos-2027",
