@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "language": "ru",
-  "verifiedAt": "2026-12-21",
-  "generatedAt": "2026-12-21T17:10:00+03:00",
+  "verifiedAt": "2026-12-28",
+  "generatedAt": "2026-12-28T18:00:06+03:00",
   "events": [
     {
       "id": "fedorov-2026",
@@ -3513,7 +3513,7 @@
       "program": "https://www.wsopras2027.org/index.php?c=category&id=2",
       "registration": "https://www.wsopras2027.org/",
       "submit": "https://www.wsopras2027.org/index.php?c=category&id=3",
-      "verified": "2026-11-09",
+      "verified": "2026-12-28",
       "description": "WSOPRAS 2027 в Пекине: хирургия орбиты, слезоотводящих путей, век и эстетическая хирургия, научные доклады и live surgery.",
       "deadlines": [
         {
@@ -3612,7 +3612,7 @@
       "program": null,
       "registration": null,
       "submit": null,
-      "verified": "2026-12-21",
+      "verified": "2026-12-28",
       "description": "24-я конференция Emirates Society of Ophthalmology и 2-й конгресс офтальмологических обществ стран Персидского залива. Научные сессии и хирургические wet labs.",
       "deadlines": [],
       "coordinates": [
@@ -4275,6 +4275,58 @@
       "submissionNote": " Членство: до 4 декабря, 17:00 EST; письмо о принятии: 14 января; расписание: 11 февраля; отзыв тезисов: до 5 февраля."
     },
     {
+      "id": "sunset-capital-2027",
+      "featured": false,
+      "level": "national",
+      "title": "Столица закатов — 2027",
+      "fullTitle": "IV Приволжский офтальмологический форум с международным участием «Столица закатов»",
+      "org": "Медиаль / Нижегородское отделение Общества офтальмологов России",
+      "start": "2027-05-06",
+      "end": "2027-05-07",
+      "city": "Нижний Новгород",
+      "country": "Россия",
+      "region": "Россия",
+      "mode": "Гибрид",
+      "venue": "Конгресс-центр «ОКА», просп. Гагарина, 27",
+      "categories": [
+        "Исследования",
+        "Детская офтальмология"
+      ],
+      "credits": "Документы на НМО поданы; баллы не подтверждены",
+      "submissionOpen": true,
+      "official": "https://medialnn.ru/?id=78815",
+      "program": null,
+      "registration": "https://medialnn.ru/?id=78815",
+      "submit": "https://medialnn.ru/?id=78815",
+      "verified": "2026-12-28",
+      "description": "Форум по детской и взрослой офтальмологии, диагностике, лечению и реабилитации с телемостом Нижний Новгород — Ташкент.",
+      "coordinates": [
+        56.3269,
+        44.0059
+      ],
+      "dateSource": "https://medialnn.ru/?id=78815",
+      "deadlines": [
+        {
+          "kind": "abstract",
+          "label": "Окончание приёма заявок на выступление с докладом",
+          "date": "2027-03-01",
+          "timeKnown": false,
+          "zone": "Europe/Moscow",
+          "url": "https://medialnn.ru/?id=78815",
+          "note": ""
+        },
+        {
+          "kind": "registration",
+          "label": "Окончание приёма заявок слушателей",
+          "date": "2027-05-04",
+          "timeKnown": false,
+          "zone": "Europe/Moscow",
+          "url": "https://medialnn.ru/?id=78815",
+          "note": ""
+        }
+      ]
+    },
+    {
       "id": "wcpos-vi-2027",
       "featured": true,
       "level": "major",
@@ -4726,17 +4778,17 @@
       "country": "Россия",
       "region": "Россия",
       "mode": "Очно",
-      "venue": "Moscow, Russia",
+      "venue": "НМИЦ «МНТК „Микрохирургия глаза“ им. акад. С. Н. Федорова», Бескудниковский бульвар, 59а, Москва",
       "categories": [
         "Исследования"
       ],
       "credits": "CME/НМО: уточняйте у организатора",
       "submissionOpen": false,
-      "official": "https://oor.ru/events",
-      "program": "https://oor.ru/events",
-      "registration": "https://oor.ru/events",
+      "official": "https://fedorovskie.oor.ru/",
+      "program": "https://fedorovskie.oor.ru/",
+      "registration": "https://fedorovskie.oor.ru/",
       "submit": null,
-      "verified": "2026-11-09",
+      "verified": "2026-12-28",
       "description": "Федоровские чтения 2027 — молодые учёные. Даты и место опубликованы организатором; условия участия уточняйте на официальной странице.",
       "deadlines": [],
       "level": "specialty",
@@ -4744,7 +4796,39 @@
         55.76,
         37.62
       ],
-      "dateSource": "https://oor.ru/events"
+      "dateSource": "https://fedorovskie.oor.ru/"
+    },
+    {
+      "id": "prikamskie-zori-2027",
+      "featured": false,
+      "credits": "CME/НМО: уточняйте у организатора",
+      "submissionOpen": false,
+      "program": null,
+      "registration": null,
+      "submit": null,
+      "verified": "2026-12-28",
+      "deadlines": [],
+      "level": "national",
+      "title": "Прикамские зори — 2027",
+      "fullTitle": "XXVI научно-практическая конференция офтальмологов Пермского края «Прикамские зори — 2027»",
+      "org": "ПГМУ им. Е. А. Вагнера / Минздрав Пермского края / Общество офтальмологов России",
+      "start": "2027-06-04",
+      "end": "2027-06-04",
+      "city": "Пермь",
+      "country": "Россия",
+      "region": "Россия",
+      "mode": "Очно",
+      "venue": "АМАКС Премьер-отель, ул. Монастырская, 43",
+      "categories": [
+        "Исследования"
+      ],
+      "official": "https://xn--80afhhg1accse2o.xn--p1ai/conferences/konferentsiya-oftalmologov-prikamskie-zori-2027",
+      "dateSource": "https://xn--80afhhg1accse2o.xn--p1ai/conferences/konferentsiya-oftalmologov-prikamskie-zori-2027",
+      "coordinates": [
+        58.0105,
+        56.2502
+      ],
+      "description": "Конференция офтальмологов Пермского края. Дата и площадка опубликованы постоянным информационным партнёром конференции «Орган зрения»; программа, регистрация и приём материалов пока не подтверждены."
     },
     {
       "id": "colatoc-guatemala-2027",
@@ -5039,7 +5123,7 @@
       "program": "https://www.cos-sco.ca/education-and-resources/annual-meetings-and-exhibitions/",
       "registration": "https://www.cos-sco.ca/education-and-resources/annual-meetings-and-exhibitions/",
       "submit": "https://cos-sco.secure-platform.com/2027",
-      "verified": "2026-11-09",
+      "verified": "2026-12-28",
       "description": "Ежегодный конгресс COS в Оттаве включает научные сессии, практические занятия и хирургический Film Festival. Приём тезисов и видео закрыт.",
       "deadlines": [
         {
@@ -5075,7 +5159,60 @@
         -75.7
       ],
       "dateSource": "https://www.cos-sco.ca/education-and-resources/annual-meetings-and-exhibitions/",
-      "submissionNote": "Приём тезисов и фильмов закрыт; докладчики с принятыми материалами должны подтвердить участие до 23 января 2027 года."
+      "submissionNote": "Приём тезисов и фильмов закрыт; докладчики с принятыми материалами должны подтвердить участие до 23 января 2027 года, 15:59 ET."
+    },
+    {
+      "id": "apcv-2027",
+      "featured": false,
+      "credits": "CME/НМО: уточняйте у организатора",
+      "submissionOpen": false,
+      "program": null,
+      "registration": null,
+      "submit": "https://apcv2027.github.io/",
+      "verified": "2026-12-28",
+      "deadlines": [
+        {
+          "kind": "abstract",
+          "label": "Открытие подачи тезисов",
+          "date": "2027-01-01",
+          "timeKnown": false,
+          "zone": "Asia/Bangkok",
+          "url": "https://apcv2027.github.io/",
+          "note": ""
+        },
+        {
+          "kind": "abstract",
+          "label": "Окончание подачи тезисов",
+          "date": "2027-02-28",
+          "timeKnown": false,
+          "zone": "Asia/Bangkok",
+          "url": "https://apcv2027.github.io/",
+          "note": ""
+        }
+      ],
+      "level": "specialty",
+      "title": "APCV 2027",
+      "fullTitle": "19-я Азиатско-Тихоокеанская конференция по науке о зрении (APCV 2027)",
+      "org": "Faculty of Medicine, Chulalongkorn University",
+      "start": "2027-06-30",
+      "end": "2027-07-02",
+      "city": "Бангкок",
+      "country": "Таиланд",
+      "region": "Азия–Тихоокеанский",
+      "mode": "Очно",
+      "venue": "Rattanawithayapat Building, King Chulalongkorn Memorial Hospital",
+      "categories": [
+        "Исследования",
+        "Нейроофтальмология"
+      ],
+      "official": "https://apcv2027.github.io/",
+      "dateSource": "https://apcv2027.github.io/",
+      "coordinates": [
+        13.7563,
+        100.5018
+      ],
+      "description": "Конференция по науке о зрении: зрительное восприятие, нейронаука, движения глаз и клинические исследования зрения. Результаты отбора ожидаются к концу марта; регистрация и гранты пока не объявлены.",
+      "submissionOpens": "2027-01-01"
     },
     {
       "id": "anzpos-2027",

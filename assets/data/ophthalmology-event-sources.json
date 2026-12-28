@@ -2532,6 +2532,57 @@
         "kazan-new-technologies-2027"
       ],
       "watchTerms": []
+    },
+    {
+      "id": "apcv-2027-official-2026-12-28-1",
+      "official": true,
+      "url": "https://apcv2027.github.io/",
+      "eventIds": [
+        "apcv-2027"
+      ],
+      "watchTerms": [
+        "30 June",
+        "2 July 2027",
+        "28 February 2027"
+      ]
+    },
+    {
+      "id": "prikamskie-zori-2027-official-2026-12-28-1",
+      "official": true,
+      "url": "https://xn--80afhhg1accse2o.xn--p1ai/conferences/konferentsiya-oftalmologov-prikamskie-zori-2027",
+      "eventIds": [
+        "prikamskie-zori-2027"
+      ],
+      "watchTerms": [
+        "4 июня 2027",
+        "Монастырская, 43"
+      ]
+    },
+    {
+      "id": "fedorov-readings-2027-official-2026-12-28-1",
+      "official": true,
+      "url": "https://fedorovskie.oor.ru/",
+      "eventIds": [
+        "fedorov-readings-2027"
+      ],
+      "watchTerms": [
+        "4 июня 2027",
+        "Бескудниковский бульвар"
+      ]
+    },
+    {
+      "id": "sunset-capital-2027-official-2026-12-28-1",
+      "official": true,
+      "url": "https://medialnn.ru/?id=78815",
+      "eventIds": [
+        "sunset-capital-2027"
+      ],
+      "watchTerms": [
+        "Столица закатов",
+        "06−07 мая 2027",
+        "01 марта 2027",
+        "04 мая 2027"
+      ]
     }
   ]
 }
